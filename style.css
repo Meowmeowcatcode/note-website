@@ -157,7 +157,7 @@ Notes
 
 .note-card {
     position: relative;
-    min-height: 220px;
+    height: 250px;
     background-color: #181b24;
     border-radius: 12px;
     border: 1px solid #272b36;
@@ -216,6 +216,11 @@ Notes
     color: #b8bec9;
     margin-bottom: 40px;
     white-space: pre-line;
+
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 5;
+    overflow: hidden;
 }
 
 .note-footer {
