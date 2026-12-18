@@ -9,9 +9,7 @@ var supabaseClient =
 document.addEventListener(
   "DOMContentLoaded",
   function () {
-    // =========================
-    // VARIABLES
-    // =========================
+
     var notes = [];
     var currentUser = null;
     var editingNoteId = null;
@@ -921,13 +919,11 @@ document.addEventListener(
     function getTagClass(tag) {
       var classes = {
         school:
-          "tag-school",
+          "tag-maths",
         random:
-          "tag-random",
+          "tag-furthermaths",
         ideas:
-          "tag-ideas",
-        reminders:
-          "tag-reminders"
+          "tag-computerscience",
       };
       return (
         classes[tag] || ""
