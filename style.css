@@ -20,9 +20,7 @@ margin: 0 auto;
 padding: 0 15px;
 }
 
-/* -----------------------------
-Header
------------------------------ */
+
 
 .header {
 text-align: center;
@@ -41,9 +39,7 @@ font-size: 1.1rem;
 color: #9ca3af;
 }
 
-/* -----------------------------
-Controls
------------------------------ */
+
 
 .controls {
 background-color: #181b24;
@@ -595,4 +591,29 @@ background-color: #10b981 !important;
 
 .logout-button {
 background-color: #ef4444 !important;
+}
+
+
+
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal {
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    max-height: none;
+    margin: 0;
+    border-radius: 0;
+    overflow-y: auto;
+    box-sizing: border-box;
 }
