@@ -158,8 +158,6 @@ Notes
 .note-card {
     position: relative;
     height: 250px;
-    min-height: 250px;
-    max-height: 250px;
     background-color: #181b24;
     border-radius: 12px;
     border: 1px solid #272b36;
@@ -168,14 +166,11 @@ Notes
     transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
 }
 
-.note-card:hover {
-    transform: translateY(-5px);
-    border-color: #3b4050;
-}
-
 .note-content {
-    padding: 20px;
+    display: flex;
+    flex-direction: column;
     height: 100%;
+    padding: 20px;
     overflow: hidden;
 }
 
@@ -184,57 +179,30 @@ Notes
     justify-content: space-between;
     align-items: flex-start;
     margin-bottom: 15px;
-}
-
-.note-title {
-    font-size: 1.25rem;
-    font-weight: 600;
-    color: #f3f4f6;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-    max-width: 80%;
-}
-
-.note-actions {
-    display: flex;
-    gap: 10px;
-}
-
-.delete-btn {
-    color: #6b7280;
-    background: none;
-    border: none;
-    font-size: 1rem;
-    cursor: pointer;
-    transition: color 0.3s;
-}
-
-.delete-btn:hover {
-    color: #f87171;
+    flex-shrink: 0;
 }
 
 .note-text {
     color: #b8bec9;
-    margin-bottom: 40px;
     white-space: pre-line;
-    max-height: 110px;
     overflow: hidden;
     display: -webkit-box;
     -webkit-box-orient: vertical;
-    -webkit-line-clamp: 5;
+    -webkit-line-clamp: 4;
+    line-clamp: 4;
+    margin-bottom: 0;
+    flex: 1;
+    min-height: 0;
 }
 
 .note-footer {
     display: flex;
     gap: 10px;
     align-items: center;
-    position: absolute;
-    bottom: 10px;
-    left: 20px;
-    right: 20px;
+    position: static;
+    margin-top: 10px;
+    flex-shrink: 0;
 }
-
 /* -----------------------------
 Tags
 ----------------------------- */
