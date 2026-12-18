@@ -161,9 +161,7 @@ Notes
     background-color: #181b24;
     border-radius: 12px;
     border: 1px solid #272b36;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
     overflow: hidden;
-    transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
 }
 
 .note-content {
@@ -217,17 +215,17 @@ Tags
     font-weight: 500;
 }
 
-.tag-school {
+.tag-maths {
     background-color: #252b52;
     color: #a5b4fc;
 }
 
-.tag-random {
+.tag-furthermaths {
     background-color: #342653;
     color: #c4b5fd;
 }
 
-.tag-ideas {
+.tag-computerscience {
     background-color: #123c35;
     color: #6ee7b7;
 }
@@ -284,7 +282,6 @@ Modal Base
     z-index: 9999;
     opacity: 0;
     visibility: hidden;
-    transition: opacity 0.3s, visibility 0.3s;
 }
 
 .modal-overlay.active {
@@ -296,7 +293,6 @@ Modal Base
     background-color: #181b24;
     border: 1px solid #2d3340;
     border-radius: 12px;
-    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
     width: 100%;
     max-width: 500px;
     max-height: 90vh;
