@@ -158,6 +158,8 @@ Notes
 .note-card {
     position: relative;
     height: 250px;
+    min-height: 250px;
+    max-height: 250px;
     background-color: #181b24;
     border-radius: 12px;
     border: 1px solid #272b36;
@@ -168,13 +170,13 @@ Notes
 
 .note-card:hover {
     transform: translateY(-5px);
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
     border-color: #3b4050;
 }
 
 .note-content {
     padding: 20px;
     height: 100%;
+    overflow: hidden;
 }
 
 .note-header {
@@ -216,11 +218,11 @@ Notes
     color: #b8bec9;
     margin-bottom: 40px;
     white-space: pre-line;
-
+    max-height: 110px;
+    overflow: hidden;
     display: -webkit-box;
     -webkit-box-orient: vertical;
     -webkit-line-clamp: 5;
-    overflow: hidden;
 }
 
 .note-footer {
