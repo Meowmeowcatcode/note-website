@@ -104,7 +104,7 @@
       <h1>NOTES</h1>
     </header>
 
-    <!-- AUTHENTICATION -->
+ 
     <div class="auth-section">
       <h3 class="auth-title">Your Account</h3>
 
@@ -155,7 +155,7 @@
       <div id="authStatus" class="auth-status"></div>
     </div>
 
-    <!-- APP -->
+ 
     <div id="appContent">
 
       <div class="controls">
@@ -191,9 +191,11 @@
         <p>Add a note</p>
       </div>
 
-      <!-- ADD NOTE MODAL -->
+      
       <div id="addNoteModal" class="modal-overlay">
         <div class="modal">
+        <Modal isOpen={modal} toggle={toggle} fullscreen>
+
 
           <div class="modal-header">
             <h3 class="modal-title">New Note</h3>
@@ -298,7 +300,7 @@
         </div>
       </div>
 
-      <!-- DELETE MODAL -->
+  
       <div id="confirmModal" class="modal-overlay">
 
         <div class="modal confirmation-modal">
